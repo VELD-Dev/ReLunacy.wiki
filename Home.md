@@ -27,13 +27,13 @@ Objects structure are displayed this way:
 
 # Sections
 1. **Structure**  
-  1.1. **Asset Lookup**    
-    1.1.1. **New Engine**  
-    1.1.2. **Old Engine**  
+  1. **Asset Lookup**    
+    1. **New Engine**  
+    2. **Old Engine**  
 2. **Types**  
-  2.1. **AssetPointers** (new engine only)  
-  2.2. **Texture**  
-    2.2.1. **Texture metadata**  
-      2.2.1.1. **New Engine**  
-      2.2.1.2. **Old Engine**  
-    2.2.2. **Texture Highmips Metadata**  
+  1. **AssetPointers** (new engine only)  
+  2. **Texture**  
+    1. **Texture metadata**  
+      1. **New Engine**  
+      2. **Old Engine**  
+    2. **Texture Highmips Metadata**  
